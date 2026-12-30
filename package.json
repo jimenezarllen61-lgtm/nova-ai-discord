@@ -3,12 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/src/index.js",
-    "register": "tsx scripts/register-commands.ts"
+    "register": "node dist/scripts/register-commands.js"
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
